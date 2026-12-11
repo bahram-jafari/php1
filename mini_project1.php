@@ -1,6 +1,6 @@
 <?php
-$studentname="M Haroon Faizi";
-$ID="SE2026_40";
+$studentname="Bahram Jafari";
+
 $subject="Web II";
 $marks=95;
 $attendance=100;
